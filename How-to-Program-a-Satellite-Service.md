@@ -2,6 +2,8 @@
 
 A service is a user-accessible suite of functionality, logically separated into "business actions" - for our purposes, each service generally maps to a connected device, or set of telemetery. [Wikipedia SOA](https://en.wikipedia.org/wiki/Service-oriented_architecture)
 
+[Here's](https://pdfs.semanticscholar.org/f2c6/8bc98a02dcd0d9d6f2e0c11c66d53e53d169.pdf) some other reading on cubeSat software architecture that supplies good context.
+
 #### Note about the design
 Some things are in the platform/ folder to separate the generic service functionality and network management from the platform implementation. We are only implementing services on the Athena OBC on Ex-Alta 2; we will continue to keep things separate for future reuse.
 
