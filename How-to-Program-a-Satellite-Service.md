@@ -125,3 +125,5 @@ Notes:
 * The structure uses the directive `__attribute__((packed))` which pushed the data fields together and gets rid of padding, which we want for this purpose
 * The byte order is converted to network order (`htonflt`)
 * We check that the size of the structure is not larger than the CSP buffer size
+
+This packet has now been modified by the HAL function, and can then be treated like the other case (set packet size, set status byte, and return!)
